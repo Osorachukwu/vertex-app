@@ -14,3 +14,4 @@ router.post('/promote-first-admin', promoteFirstAdmin);
 router.put('/users/:id/role', protect, authorizeRole('admin'), updateUserRole);
 
 module.exports = router;
+// from master
